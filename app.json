@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Cedar Roll",
+    "slug": "cedar-roll",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}
+

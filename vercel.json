@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/students", "destination": "/api/students" },
+    { "source": "/students/:path*", "destination": "/api/students/:path*" },
+    { "source": "/health", "destination": "/api/health" }
+  ]
+}
